@@ -185,6 +185,25 @@ Homepage: https://github.com/cutefishos/icons
 Description: CutefishOS icon theme
  CutefishOS icon theme based on Colloid-icon-theme.
 
+Package: cutefish-installer
+Architecture: amd64
+Version: 1.0~git20261219194028.f831b30-1+unwritten1
+Priority: optional
+Section: admin
+Maintainer: Reion Wong <reionwong@gmail.com>
+Installed-Size: 1482
+Depends: cutefish-toolkit (>= 1.0~git20261217093425.d61e65a), dosfstools, e2fsprogs, fdisk, squashfs-tools, util-linux, libc6 (>= 2.34), libgcc-s1 (>= 3.0), libicu76 (>= 76.1-1~), libstdc++6 (>= 14)
+Filename: pool/main/cutefish-installer_1.0~git20261219194028.f831b30-1+unwritten1_amd64.deb
+Size: 391252
+MD5sum: d35a259bc999ea99ed60fe4670494f7f
+SHA1: 4f703dfe93a787c3852c95c982b97b53c2cbc90b
+SHA256: 2c024fb11e684459f9bd0d83fadb8ce94a78a4ed4de5c1dd972bf12cad902e0c
+SHA512: fba3529d5f7691657209a7bea77d0092bd40085f2487ccd1b273c379fd471c7d75c5673a302f71fe9adfc3f35c3e2e31a9e18d7e656f948db41cc71ce1dd564d
+Homepage: https://github.com/cutefishos/cutefish-installer
+Description: Cutefish installer
+ Installs Cutefish from the live system onto a disk. It is meant for the live
+ image only: installing the system removes it.
+
 Package: cutefish-preview
 Architecture: amd64
 Version: 1.0~git20261217075130.ae9b1e8-1+ci20261217215306
@@ -366,6 +385,50 @@ Description: Unwritten OS's desktop, all of it
  Depends on every package of Unwritten OS's own: the desktop and the
  system's name. A package the system gains in an update comes in a new
  version of this one, so that an ordinary upgrade brings it.
+
+Package: unwritten-desktop
+Architecture: all
+Version: 2
+Priority: optional
+Section: metapackages
+Maintainer: Unwritten OS <204489706+frs49@users.noreply.github.com>
+Depends: unwritten-release, unwritten-hardware,
+ cutefish-calculator, cutefish-calendar, cutefish-clock, cutefish-compositor,
+ cutefish-core, cutefish-disk-utility, cutefish-dm, cutefish-filemanager,
+ cutefish-framework, cutefish-icon-theme, cutefish-preview,
+ cutefish-qt-plugins, cutefish-settings, cutefish-system-monitor,
+ cutefish-terminal, cutefish-text-editor, cutefish-toolkit,
+ cutefish-video-player, cutefish-wallpapers, xdg-desktop-portal-cutefish
+Filename: pool/main/unwritten-desktop_2_all.deb
+Size: 1368
+MD5sum: 43af0e7ea37f360923f7e28955aa9afa
+SHA1: 3aaeaf82e5a6012740fde4bb0c9607affe8c4bcd
+SHA256: 747ac266cf4c8475de086c53c4b0f5f86a9bc307dcf2e26309e3e5400104e5aa
+SHA512: 4d90f36c4b7ba7c987dd7956891c98ae34a8955fa876a951c33ca5172c8696330778a45b935cee915cb75cf7f783d645637d3a325e3f80f030dcb5d43e1cb1aa
+Homepage: https://unwrittenos-project.github.io/
+Description: Unwritten OS's desktop, all of it
+ Depends on every package of Unwritten OS's own: the desktop and the
+ system's name. A package the system gains in an update comes in a new
+ version of this one, so that an ordinary upgrade brings it.
+
+Package: unwritten-hardware
+Architecture: all
+Version: 1
+Priority: optional
+Section: admin
+Maintainer: Unwritten OS <204489706+frs49@users.noreply.github.com>
+Depends: kmod, initramfs-tools
+Filename: pool/main/unwritten-hardware_1_all.deb
+Size: 1964
+MD5sum: a1b12d08c064e398b7cfbad5cf7424b9
+SHA1: 13bf7c53673a26b7812a9e1ef454b0d615faffde
+SHA256: 2757e09da220f5f7daf187f5ce7a1b81ea01b590b030c10d63109cba71b3ec0f
+SHA512: 3854dc1a194d21d693491c57d16af3313134a0d8239899ae746769e454a2f903b608d51d815a0e143302f6beffda5e0c7010383adb7d13877e02308e135cd49e
+Homepage: https://unwrittenos-project.github.io/
+Description: Unwritten OS's settings for hardware
+ How Unwritten OS sets up particular hardware, kept in a package so that
+ updates can change it: on Apple keyboards the media keys (brightness,
+ sound) come first and F1-F12 with Fn, as on macOS.
 
 Package: unwritten-release
 Architecture: all
