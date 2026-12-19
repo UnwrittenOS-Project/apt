@@ -1,0 +1,24 @@
+Architectures: amd64
+Codename: trixie
+Components: main
+Date: Sat, 19 Dec 2026 18:43:43 +0000
+Description: Unwritten OS desktop packages
+Label: Unwritten OS
+Origin: Unwritten OS
+Suite: trixie
+MD5Sum:
+ 98e4e5b33b6d397b7d37b5a67d0cd9b7            21112 main/binary-amd64/Packages
+ dfff7f10ee9fb62f8ff5033a2876f504             6913 main/binary-amd64/Packages.gz
+ 7f79722e87988057cc9a475f1ea2df3a             6428 main/binary-amd64/Packages.xz
+SHA1:
+ 7d732bb7d6edc870e3cd8f7a2503a4748f07e7d4            21112 main/binary-amd64/Packages
+ 1549190691dbcb3074b3c4af637825928d35c8db             6913 main/binary-amd64/Packages.gz
+ 49eaa3f323e7da81ebbe5939ceabff4169bc3300             6428 main/binary-amd64/Packages.xz
+SHA256:
+ c7a6e4bbbaf2c3dc63ef602dd9b4ba48dea44e8c39da1c85a17e30ed31a915c0            21112 main/binary-amd64/Packages
+ e2d92ce846fc3517576abcc081f2e8a52e38c373b6479637dca36c6dfb4c4b01             6913 main/binary-amd64/Packages.gz
+ 260c693423879c13bc2024150b220fd8f9e76670c1d45dd969f8bb321d3b2437             6428 main/binary-amd64/Packages.xz
+SHA512:
+ c6830cb8c953f6fd484fdb689b7464dafc2c0749ca998c7c6bb685abca478b1ead0dea33023e262b5c19a6a653cdefcd154b6c7d634dacdd14235ab7b0a35e1e            21112 main/binary-amd64/Packages
+ c53fd29d852162f437d3c63ba6053e2bc24e9047f95f2c83c3340dfd579a50a87575ad4aa79accf7c7bce4633143da6f0c8c247c3f7ea2384943cc1e92159a0d             6913 main/binary-amd64/Packages.gz
+ 15119d176fcf248dee2c8ca19b6770d1445b0c46bc08de0343da7acb4cffb6a9cec75a71ddfceb71ed7ba6cbfe6514eb4514011e5cece7a63dbda7b43617e9ba             6428 main/binary-amd64/Packages.xz
