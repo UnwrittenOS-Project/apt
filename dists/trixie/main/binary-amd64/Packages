@@ -342,6 +342,31 @@ SHA512: 31911c5fe1d0d53171d57255e80c7f20c702c778ebc2169211998494edfa986736707d3c
 Homepage: https://github.com/cutefishos/wallpapers
 Description: CutefishOS Wallpapers
 
+Package: unwritten-desktop
+Architecture: all
+Version: 1
+Priority: optional
+Section: metapackages
+Maintainer: Unwritten OS <204489706+frs49@users.noreply.github.com>
+Depends: unwritten-release,
+ cutefish-calculator, cutefish-calendar, cutefish-clock, cutefish-compositor,
+ cutefish-core, cutefish-disk-utility, cutefish-dm, cutefish-filemanager,
+ cutefish-framework, cutefish-icon-theme, cutefish-preview,
+ cutefish-qt-plugins, cutefish-settings, cutefish-system-monitor,
+ cutefish-terminal, cutefish-text-editor, cutefish-toolkit,
+ cutefish-video-player, cutefish-wallpapers, xdg-desktop-portal-cutefish
+Filename: pool/main/unwritten-desktop_1_all.deb
+Size: 1356
+MD5sum: f4fb50cb4489808d81ab2fa440180cb5
+SHA1: c8604fc0ee5f1d945e808610e2531ad39b574b79
+SHA256: e8d3f46db63fedd5cd346d8dd7a882b899b5093547ffa1ade12fc16a246cf37b
+SHA512: 7f060ece56fd5ffd8b4694e604d453de227237004cc52feeb0676c23437eca4c32428178b19d3870c5fb0a45772e27d98889fcc62f709f63ef52a4e5113cac90
+Homepage: https://unwrittenos-project.github.io/
+Description: Unwritten OS's desktop, all of it
+ Depends on every package of Unwritten OS's own: the desktop and the
+ system's name. A package the system gains in an update comes in a new
+ version of this one, so that an ordinary upgrade brings it.
+
 Package: unwritten-release
 Architecture: all
 Version: 1
