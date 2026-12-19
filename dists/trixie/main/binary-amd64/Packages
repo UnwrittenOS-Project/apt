@@ -342,6 +342,25 @@ SHA512: 31911c5fe1d0d53171d57255e80c7f20c702c778ebc2169211998494edfa986736707d3c
 Homepage: https://github.com/cutefishos/wallpapers
 Description: CutefishOS Wallpapers
 
+Package: unwritten-release
+Architecture: all
+Version: 1
+Priority: important
+Section: admin
+Maintainer: Unwritten OS <204489706+frs49@users.noreply.github.com>
+Depends: base-files
+Filename: pool/main/unwritten-release_1_all.deb
+Size: 1988
+MD5sum: bfec7931b290310b46630e7c5aa19b08
+SHA1: 2608dd997f88725c16a63ad6e4e9ae15f34111fa
+SHA256: 500ff3489ab2d618e43e7854d3b7ab15546e8db723024ab6bbc54b41832d3293
+SHA512: 1d00f96e1338ad977ccc1c8974e2a821e6d8f1d1af0e925430caa61d1f2008317fcef72757c606816714416352a121dcdbadbf15249a57011c1b40afe0ce55c0
+Homepage: https://unwrittenos-project.github.io/
+Description: Unwritten OS's name and version
+ The system's os-release and the console's login prompt: what programs,
+ Settings' About page and the installer show as the system's name. Debian's
+ own files stay beside them, diverted, and come back when this is removed.
+
 Package: xdg-desktop-portal-cutefish
 Architecture: amd64
 Version: 1.0~git20261212113724.808dde7-1+ci20261217215306
